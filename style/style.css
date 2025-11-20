@@ -1,0 +1,49 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #12122b;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+h1 {
+  color: #61dafb;
+}
+#game-info {
+  display: flex;
+  justify-content: space-between;
+  width: 300px;
+  margin: 10px 0;
+  font-size: 18px;
+}
+#expr {
+  font-size: 24px;
+  margin: 20px;
+}
+input {
+  padding: 8px;
+  font-size: 18px;
+  border: none;
+  border-radius: 4px;
+}
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 18px;
+  background-color: #61dafb;
+  color: #000;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#result {
+  margin-top: 15px;
+  font-size: 20px;
+}
+#timer {
+  color: #ff5555;
+  font-weight: bold;
+}
